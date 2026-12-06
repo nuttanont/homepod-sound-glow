@@ -1,0 +1,9 @@
+.venv/
+build/
+GlowApp/.build/
+__pycache__/
+*.pyc
+.DS_Store
+*.wav
+# source of the published artifact page; docs/how-it-works.md is the repo version
+docs/how-it-works.html

@@ -1,0 +1,2 @@
+pyatv==0.18.0
+srptools<2  # pyatv 0.18 breaks with srptools 2.x
